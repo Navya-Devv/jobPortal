@@ -1,0 +1,67 @@
+{
+  "polyfillFiles": [
+    "static/chunks/polyfills-78c92fac7aa8fdd8.js"
+  ],
+  "devFiles": [],
+  "ampDevFiles": [],
+  "lowPriorityFiles": [
+    "static/KOuIxh39r6CBioA7Pui8K/_buildManifest.js",
+    "static/KOuIxh39r6CBioA7Pui8K/_ssgManifest.js"
+  ],
+  "rootMainFiles": [],
+  "pages": {
+    "/": [
+      "static/chunks/webpack-6ef43a8d4a395f49.js",
+      "static/chunks/framework-2c16ac744b6cdea6.js",
+      "static/chunks/main-2d94ec6e4d65c635.js",
+      "static/chunks/pages/index-0a94ec07f4abf4c9.js"
+    ],
+    "/_app": [
+      "static/chunks/webpack-6ef43a8d4a395f49.js",
+      "static/chunks/framework-2c16ac744b6cdea6.js",
+      "static/chunks/main-2d94ec6e4d65c635.js",
+      "static/css/4dfd1c6932ad1039.css",
+      "static/chunks/pages/_app-81b5b212b7ab0f62.js"
+    ],
+    "/_error": [
+      "static/chunks/webpack-6ef43a8d4a395f49.js",
+      "static/chunks/framework-2c16ac744b6cdea6.js",
+      "static/chunks/main-2d94ec6e4d65c635.js",
+      "static/chunks/pages/_error-77823ddac6993d35.js"
+    ],
+    "/employer": [
+      "static/chunks/webpack-6ef43a8d4a395f49.js",
+      "static/chunks/framework-2c16ac744b6cdea6.js",
+      "static/chunks/main-2d94ec6e4d65c635.js",
+      "static/chunks/pages/employer-c0bb2b8e9e68267a.js"
+    ],
+    "/results": [
+      "static/chunks/webpack-6ef43a8d4a395f49.js",
+      "static/chunks/framework-2c16ac744b6cdea6.js",
+      "static/chunks/main-2d94ec6e4d65c635.js",
+      "static/chunks/pages/results-9433991630ca23cd.js"
+    ],
+    "/seeker": [
+      "static/chunks/webpack-6ef43a8d4a395f49.js",
+      "static/chunks/framework-2c16ac744b6cdea6.js",
+      "static/chunks/main-2d94ec6e4d65c635.js",
+      "static/chunks/595-f37b9ad9a04e56c3.js",
+      "static/chunks/618-2822300340fb0c8b.js",
+      "static/chunks/pages/seeker-0b52db895f6c71c6.js"
+    ],
+    "/skills": [
+      "static/chunks/webpack-6ef43a8d4a395f49.js",
+      "static/chunks/framework-2c16ac744b6cdea6.js",
+      "static/chunks/main-2d94ec6e4d65c635.js",
+      "static/chunks/pages/skills-78c2c5b3fee6c2f6.js"
+    ],
+    "/trends": [
+      "static/chunks/webpack-6ef43a8d4a395f49.js",
+      "static/chunks/framework-2c16ac744b6cdea6.js",
+      "static/chunks/main-2d94ec6e4d65c635.js",
+      "static/chunks/595-f37b9ad9a04e56c3.js",
+      "static/chunks/pages/trends-ea7594657cd5f008.js"
+    ]
+  },
+  "ampFirstPages": []
+}

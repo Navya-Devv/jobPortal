@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+psycopg2-binary
+pydantic
+numpy
+httpx
+python-dotenv
+
+python-multipart>=0.0.9
+
+python-multipart>=0.0.9
